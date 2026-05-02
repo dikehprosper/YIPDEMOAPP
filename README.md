@@ -1,50 +1,51 @@
-# Welcome to your Expo app 👋
+# YipDemoApp
+A simple Expo React Native app for managing products, built with modern UI components and file-based routing.
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Features
+- Add, view, and remove products
+- Product images, price formatting, and date added
+- Modern, reusable UI components (Button, Input, Card, etc.)
+- Haptic feedback and loading states
+- Expo Router & React Navigation
+- TypeScript support
 
-## Get started
 
-1. Install dependencies
+## Project Structure
+```
+app/
+  index.tsx                # App entry, navigation setup
+  src/screens/             # Home, AddProduct, ProductDetail screens
+components/                # Reusable UI components
+context/ProductContext.tsx # Global product state (React Context)
+assets/                    # Images and other static assets
+```
 
+## Getting Started
+
+1. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+2. **Start the app**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+3. **Open in your device or simulator**
+   - Scan the QR code with Expo Go, or
+   - Press `a` for Android, `i` for iOS, or `w` for web
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Scripts
+- `npm start` — Start Expo development server
+- `npm run reset-project` — Reset to a fresh project state
+- `npm run android` — Run on Android emulator/device
+- `npm run ios` — Run on iOS simulator/device
+- `npm run web` — Run in web browser
+- `npm run lint` — Lint the codebase
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Customization
+- Edit screens in `app/src/screens/`
+- Add or update UI components in `components/`
+- Update product logic in `context/ProductContext.tsx`
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
